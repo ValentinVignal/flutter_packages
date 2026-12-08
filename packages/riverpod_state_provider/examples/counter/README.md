@@ -1,1 +1,1 @@
-The standard Flutter Counter example built with riverpod and riverpod_state_provider
+The standard Flutter Counter example built with riverpod and riverpod_state_provider_annotation and riverpod_state_provider_generator
