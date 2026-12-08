@@ -12,6 +12,10 @@ flags:
     paths:
       - packages/imperative_page_routes/
     carryforward: true
+  riverpod_state_provider:
+    paths:
+      - packages/riverpod_state_provider/riverpod_state_provider/
+    carryforward: true
   riverpod_state_provider_generator:
     paths:
       - packages/riverpod_state_provider/riverpod_state_provider_generator/
@@ -28,12 +32,15 @@ flags:
 coverage:
   status:
     project:
-      animated_collection: 
+      animated_collection:
         flags:
           - animated_collection
       imperative_page_routes:
         flags:
           - imperative_page_routes
+      riverpod_state_provider:
+        flags:
+          - riverpod_state_provider
       riverpod_state_provider_generator:
         flags:
           - riverpod_state_provider_generator
@@ -43,4 +50,3 @@ coverage:
       static_json_serializable_generator:
         flags:
           - static_json_serializable_generator
-      
