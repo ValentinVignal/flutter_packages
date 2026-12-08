@@ -30,7 +30,7 @@ scripts:
     run: melos run test:dart; melos run test:flutter 
 
   test-coverage:dart:
-    exec: dart test --coverage=coverage/lcov.info
+    exec: dart pub global run coverage:test_with_coverage
     packageFilters:
       flutter: false
       dirExists: test
