@@ -7,9 +7,9 @@ import 'package:riverpod/riverpod.dart';
 /// selected item – which can then be combined with other providers or accessed
 /// in multiple screens.
 /// {@endtemplate}
-class _RiverpodStateNotifier<T> extends Notifier<T> {
+class RiverpodStateNotifier<T> extends Notifier<T> {
   /// {@macro riverpod_state_provider}
-  _RiverpodStateNotifier._(this._build);
+  RiverpodStateNotifier._(this._build);
 
   final T Function(Ref) _build;
 
@@ -44,15 +44,15 @@ class _RiverpodStateNotifier<T> extends Notifier<T> {
 
 /// {@macro riverpod_state_provider}
 extension type RiverpodStateProvider<T>._(
-  NotifierProvider<_RiverpodStateNotifier<T>, T> _provider,
-) implements NotifierProvider<_RiverpodStateNotifier<T>, T> {
+  NotifierProvider<RiverpodStateNotifier<T>, T> _provider,
+) implements NotifierProvider<RiverpodStateNotifier<T>, T> {
   /// {@macro riverpod_state_provider}
   RiverpodStateProvider(T Function(Ref) build)
-    : _provider = NotifierProvider(() => _RiverpodStateNotifier._(build));
+    : _provider = NotifierProvider(() => RiverpodStateNotifier._(build));
 
   /// {@macro riverpod_state_provider}
   RiverpodStateProvider.autoDispose(T Function(Ref) build)
     : _provider = NotifierProvider.autoDispose(
-        () => _RiverpodStateNotifier._(build),
+        () => RiverpodStateNotifier._(build),
       );
 }
