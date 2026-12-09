@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:static_json_serializable_annotation/static_json_serializable_annotation.dart';
 
 part 'main.g.dart';
