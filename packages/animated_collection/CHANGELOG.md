@@ -1,4 +1,4 @@
-## NEXT
+## 1.6.0
 
 - Migrate to material_ui.
 - Updates minimum supported SDK version to Flutter 3.47/Dart 3.13.
