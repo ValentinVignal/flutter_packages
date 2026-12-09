@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:selective_ignore_pointer/selective_ignore_pointer.dart';
 
 void main() {

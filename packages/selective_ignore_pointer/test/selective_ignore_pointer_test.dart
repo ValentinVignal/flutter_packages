@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:selective_ignore_pointer/selective_ignore_pointer.dart';
 
@@ -20,7 +20,7 @@ void main() {
                   key: Key('1'),
                   width: 100,
                   height: 100,
-                  color: Colors.red,
+                  color: Color(0xffff0000),
                 ),
               ),
               PointerPassthrough(
@@ -32,7 +32,7 @@ void main() {
                     key: Key('2'),
                     width: 100,
                     height: 100,
-                    color: Colors.blue,
+                    color: Color(0xff0000ff),
                   ),
                 ),
               ),
@@ -71,7 +71,7 @@ void main() {
               key: Key('1'),
               width: 100,
               height: 100,
-              color: Colors.red,
+              color: Color(0xffff0000),
             ),
           ),
         ),
@@ -110,7 +110,7 @@ void main() {
                 key: Key('1'),
                 width: 100,
                 height: 100,
-                color: Colors.red,
+                color: Color(0xffff0000),
               ),
             ),
           ),

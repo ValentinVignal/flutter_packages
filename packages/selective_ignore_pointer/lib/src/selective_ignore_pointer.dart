@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+import 'package:flutter/widgets.dart';
 
 /// Tracker that manages which RenderBoxes are allowed to receive pointer events
 /// even when [SelectiveIgnorePointer] is ignoring.
