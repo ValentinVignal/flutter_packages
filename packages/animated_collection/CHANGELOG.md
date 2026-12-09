@@ -1,3 +1,8 @@
+## NEXT
+
+- Migrate to material_ui.
+- Updates minimum supported SDK version to Flutter 3.47/Dart 3.13.
+
 ## 1.5.2
 
 - Use `vector_math` 2.2.0 for `Matrix4` operations.
