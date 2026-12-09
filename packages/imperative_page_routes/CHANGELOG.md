@@ -1,4 +1,4 @@
-## NEXT
+## 1.0.0
 
 - **BREAKING** Migrates to `material_ui`.
 - Updates minimum supported SDK version to Flutter 3.47/Dart 3.13.
