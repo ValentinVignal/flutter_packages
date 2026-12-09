@@ -29,10 +29,7 @@ class DialogRoute extends GoRouteData {
   const DialogRoute();
   @override
   Page<void> buildPage(BuildContext context, GoRouterState state) {
-    return DialogPage(
-      key: state.pageKey,
-      child: const DialogScreen(),
-    );
+    return DialogPage(key: state.pageKey, child: const DialogScreen());
   }
 }
 
@@ -51,9 +48,6 @@ class DrawerRoute extends GoRouteData {
   const DrawerRoute();
   @override
   Page<void> buildPage(BuildContext context, GoRouterState state) {
-    return DrawerPage(
-      key: state.pageKey,
-      child: const DrawerScreen(),
-    );
+    return DrawerPage(key: state.pageKey, child: const DrawerScreen());
   }
 }

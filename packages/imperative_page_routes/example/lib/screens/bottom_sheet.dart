@@ -11,9 +11,7 @@ class BottomSheetScreen extends StatelessWidget {
         constraints: BoxConstraints(
           maxHeight: MediaQuery.sizeOf(context).height / 2,
         ),
-        child: const Center(
-          child: Text('Bottom sheet'),
-        ),
+        child: const Center(child: Text('Bottom sheet')),
       ),
     );
   }

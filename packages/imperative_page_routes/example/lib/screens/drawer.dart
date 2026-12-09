@@ -8,15 +8,8 @@ class DrawerScreen extends StatelessWidget {
     return const Drawer(
       child: Column(
         children: [
-          Align(
-            alignment: Alignment.centerRight,
-            child: CloseButton(),
-          ),
-          Expanded(
-            child: Center(
-              child: Text('Drawer'),
-            ),
-          ),
+          Align(alignment: Alignment.centerRight, child: CloseButton()),
+          Expanded(child: Center(child: Text('Drawer'))),
         ],
       ),
     );
