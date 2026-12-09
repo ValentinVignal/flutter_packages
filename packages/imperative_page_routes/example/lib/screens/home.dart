@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide DialogRoute;
+import 'package:material_ui/material_ui.dart' hide DialogRoute;
 import 'package:imperative_page_routes_example/routes.dart';
 
 class HomeScreen extends StatelessWidget {

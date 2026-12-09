@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A page that looks like a drawer.
 class DrawerPage extends Page<dynamic> {

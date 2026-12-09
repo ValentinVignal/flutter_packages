@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A page to display a dialog.
 class DialogPage extends Page<dynamic> {
