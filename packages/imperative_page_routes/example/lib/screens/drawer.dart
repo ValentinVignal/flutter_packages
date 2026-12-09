@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DrawerScreen extends StatelessWidget {
   const DrawerScreen({super.key});
@@ -8,15 +8,8 @@ class DrawerScreen extends StatelessWidget {
     return const Drawer(
       child: Column(
         children: [
-          Align(
-            alignment: Alignment.centerRight,
-            child: CloseButton(),
-          ),
-          Expanded(
-            child: Center(
-              child: Text('Drawer'),
-            ),
-          ),
+          Align(alignment: Alignment.centerRight, child: CloseButton()),
+          Expanded(child: Center(child: Text('Drawer'))),
         ],
       ),
     );

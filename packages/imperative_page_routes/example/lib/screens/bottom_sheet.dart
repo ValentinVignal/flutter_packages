@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class BottomSheetScreen extends StatelessWidget {
   const BottomSheetScreen({super.key});
@@ -11,9 +11,7 @@ class BottomSheetScreen extends StatelessWidget {
         constraints: BoxConstraints(
           maxHeight: MediaQuery.sizeOf(context).height / 2,
         ),
-        child: const Center(
-          child: Text('Bottom sheet'),
-        ),
+        child: const Center(child: Text('Bottom sheet')),
       ),
     );
   }

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide DialogRoute;
+import 'package:material_ui/material_ui.dart' hide DialogRoute;
 import 'package:imperative_page_routes_example/routes.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -7,9 +7,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Home'),
-      ),
+      appBar: AppBar(title: const Text('Home')),
       body: ListView(
         children: [
           const SizedBox(height: 16),

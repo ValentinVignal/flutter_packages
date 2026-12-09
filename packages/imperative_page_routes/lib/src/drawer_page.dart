@@ -1,32 +1,23 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A page that looks like a drawer.
 class DrawerPage extends Page<dynamic> {
   /// A page that looks like a drawer.
-  const DrawerPage({
-    required this.child,
-    super.key,
-  });
+  const DrawerPage({required this.child, super.key});
 
   /// The child to display.
   final Widget child;
 
   @override
   Route<dynamic> createRoute(BuildContext context) {
-    return DrawerPageRoute(
-      settings: this,
-    );
+    return DrawerPageRoute(settings: this);
   }
 }
 
 /// The route used by [DrawerPage].
 class DrawerPageRoute extends TransitionRoute<dynamic> {
   /// The route used by [DrawerPage].
-  DrawerPageRoute({
-    required DrawerPage settings,
-  }) : super(
-          settings: settings,
-        );
+  DrawerPageRoute({required DrawerPage settings}) : super(settings: settings);
   @override
   Iterable<OverlayEntry> createOverlayEntries() {
     return [
@@ -40,10 +31,7 @@ class DrawerPageRoute extends TransitionRoute<dynamic> {
                 flex: 5,
                 child: SlideTransition(
                   position: animation!.drive(
-                    Tween(
-                      begin: const Offset(1, 0),
-                      end: Offset.zero,
-                    ),
+                    Tween(begin: const Offset(1, 0), end: Offset.zero),
                   ),
                   child: (settings as DrawerPage).child,
                 ),
