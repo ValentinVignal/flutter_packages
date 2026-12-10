@@ -1,6 +1,10 @@
+## NEXT
+
+- Allow sdk 3.13.0.
+
 ## 0.0.1
 
-- Make `RiverpodStateNotifier` public.
+- Makes `RiverpodStateNotifier` public.
 
 ## 0.0.0
 
